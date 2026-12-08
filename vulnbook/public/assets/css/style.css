@@ -1,0 +1,28 @@
+:root {
+    color-scheme: dark;
+    --bg: #0f1216;
+    --fg: #d7dde4;
+    --muted: #8a95a3;
+    --accent: #4fb0ff;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.5 system-ui, sans-serif;
+}
+
+.placeholder {
+    max-width: 640px;
+    margin: 15vh auto;
+    padding: 0 1rem;
+}
+
+.placeholder h1 {
+    color: var(--accent);
+}
+
+code {
+    color: var(--muted);
+}
