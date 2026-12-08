@@ -1,0 +1,5 @@
+{"commandline":"ffuf -u http://web01.htb/FUZZ -w /usr/share/wordlists/dirb/common.txt -of json -o ffuf.json","time":"2024-12-08T10:10:00Z","results":[
+{"input":{"FFUFHASH":"a1b2c3","FUZZ":"admin"},"position":12,"status":301,"length":310,"words":20,"lines":10,"content-type":"text/html; charset=iso-8859-1","redirectlocation":"http://web01.htb/admin/","scraper":{},"duration":45000000,"resultfile":"","url":"http://web01.htb/admin","host":"web01.htb"},
+{"input":{"FFUFHASH":"a1b2c4","FUZZ":"index.php"},"position":40,"status":200,"length":10918,"words":3200,"lines":350,"content-type":"text/html; charset=UTF-8","redirectlocation":"","scraper":{},"duration":30000000,"resultfile":"","url":"http://web01.htb/index.php","host":"web01.htb"},
+{"input":{"FFUFHASH":"a1b2c5","FUZZ":"server-status"},"position":77,"status":403,"length":277,"words":20,"lines":10,"content-type":"text/html; charset=iso-8859-1","redirectlocation":"","scraper":{},"duration":20000000,"resultfile":"","url":"http://web01.htb/server-status","host":"web01.htb"}
+],"config":{"url":"http://web01.htb/FUZZ","method":"GET"}}

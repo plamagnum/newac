@@ -5,6 +5,7 @@ declare(strict_types=1);
 use VulnBook\Auth;
 use VulnBook\Controllers\AuthController;
 use VulnBook\Controllers\HostController;
+use VulnBook\Controllers\ImportController;
 use VulnBook\Controllers\ProjectController;
 use VulnBook\Database;
 use VulnBook\Env;
@@ -25,6 +26,7 @@ try {
     $authCtl = new AuthController($auth);
     $projects = new ProjectController($db);
     $hosts = new HostController($db);
+    $import = new ImportController($db);
 
     // --- службові та автентифікація (публічні маршрути) ---
     $router->get('/api/health', static function () use ($db): Response {
@@ -48,6 +50,10 @@ try {
     $router->get('/api/hosts/{id}', $hosts->show(...));
     $router->patch('/api/hosts/{id}', $hosts->update(...));
     $router->delete('/api/hosts/{id}', $hosts->destroy(...));
+
+    $router->get('/api/import/parsers', $import->parsers(...));
+    $router->post('/api/import', $import->importAuto(...));
+    $router->post('/api/hosts/{id}/import', $import->importIntoHost(...));
 
     $response = $router->dispatch($request);
 } catch (HttpException $e) {

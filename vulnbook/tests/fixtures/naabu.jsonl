@@ -1,0 +1,3 @@
+{"host":"scanme.lab","ip":"10.10.10.9","timestamp":"2024-12-08T10:00:00.000Z","port":22,"protocol":"tcp","tls":false}
+{"host":"scanme.lab","ip":"10.10.10.9","timestamp":"2024-12-08T10:00:00.100Z","port":443,"protocol":"tcp","tls":true}
+{"ip":"10.10.10.10","timestamp":"2024-12-08T10:00:00.200Z","port":{"Port":8080,"Protocol":0,"TLS":false}}

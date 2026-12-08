@@ -55,6 +55,8 @@ CREATE TABLE hosts (
     updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     UNIQUE KEY uq_hosts_name (name),
     KEY ix_hosts_status (status),
+    KEY ix_hosts_address (address),
+    KEY ix_hosts_hostname (hostname),
     CONSTRAINT fk_hosts_project FOREIGN KEY (project_id) REFERENCES projects(id) ON DELETE SET NULL,
     FULLTEXT KEY ft_hosts (name, address, hostname, os, tags, notes)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

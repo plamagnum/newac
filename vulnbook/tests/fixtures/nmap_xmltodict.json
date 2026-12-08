@@ -1,0 +1,19 @@
+{
+  "nmaprun": {
+    "@scanner": "nmap",
+    "@args": "nmap -sV 10.10.10.7",
+    "host": {
+      "status": {"@state": "up", "@reason": "echo-reply"},
+      "address": [{"@addr": "10.10.10.7", "@addrtype": "ipv4"}, {"@addr": "00:11:22:33:44:55", "@addrtype": "mac"}],
+      "hostnames": {"hostname": {"@name": "files.corp.local", "@type": "PTR"}},
+      "ports": {
+        "extraports": {"@state": "closed", "@count": "998"},
+        "port": [
+          {"@protocol": "tcp", "@portid": "21", "state": {"@state": "open"}, "service": {"@name": "ftp", "@product": "vsftpd", "@version": "3.0.3"},
+           "script": {"@id": "ftp-anon", "@output": "Anonymous FTP login allowed (FTP code 230)"}},
+          {"@protocol": "tcp", "@portid": "443", "state": {"@state": "open"}, "service": {"@name": "http", "@product": "nginx", "@version": "1.18.0", "@tunnel": "ssl"}}
+        ]
+      }
+    }
+  }
+}

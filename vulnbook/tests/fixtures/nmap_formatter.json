@@ -1,0 +1,17 @@
+{
+  "Scanner": "nmap",
+  "Version": "7.94",
+  "Host": [
+    {
+      "Status": {"State": "up", "Reason": "syn-ack"},
+      "HostAddress": [{"Address": "10.10.10.8", "AddressType": "ipv4"}],
+      "HostNames": {"HostName": [{"Name": "app.lab", "Type": "user"}]},
+      "Port": [
+        {"Protocol": "tcp", "PortID": 3306, "State": {"State": "open"}, "Service": {"Name": "mysql", "Product": "MySQL", "Version": "8.0.35"},
+         "Script": [{"ID": "mysql-info", "Output": "Protocol: 10\nVersion: 8.0.35"}]},
+        {"Protocol": "udp", "PortID": 161, "State": {"State": "open|filtered"}, "Service": {"Name": "snmp"}}
+      ],
+      "OS": {"OSMatch": [{"Name": "Linux 5.X", "Accuracy": "90"}]}
+    }
+  ]
+}
